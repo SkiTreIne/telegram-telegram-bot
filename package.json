@@ -1,0 +1,29 @@
+{
+  "name": "telegram-telegram-bot",
+  "version": "1.0.0",
+  "description": "A Telegram bot for creating posts in a channel, uploading photos, and adding buttons to posts.",
+  "main": "src/bot.ts",
+  "scripts": {
+    "start": "ts-node src/bot.ts",
+    "test": "jest"
+  },
+  "dependencies": {
+    "node-telegram-bot-api": "^0.54.0",
+    "dotenv": "^10.0.0",
+    "typescript": "^4.5.0"
+  },
+  "devDependencies": {
+    "ts-node": "^10.0.0",
+    "jest": "^27.0.0",
+    "@types/jest": "^27.0.0",
+    "@types/node": "^16.0.0"
+  },
+  "keywords": [
+    "telegram",
+    "bot",
+    "posts",
+    "photos"
+  ],
+  "author": "Your Name",
+  "license": "MIT"
+}
